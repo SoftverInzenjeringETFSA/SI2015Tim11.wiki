@@ -4,4 +4,4 @@ Welcome to the SI2015Tim11 wiki!
 
 [Task2 - Ponuda v2] ( https://github.com/SoftverInzenjeringETFSA/SI2015Tim11/blob/master/Task%202/Ponuda-Tim-11.pdf)
 
-[Task1 - SRS] (https://github.com/SoftverInzenjeringETFSA/SI2015Tim11/blob/master/Task%203/Softversko%20rje%C5%A1enje%20za%20menad%C5%BEment%20dokumenata-2.pdf)
+[Task3 - SRS] (https://github.com/SoftverInzenjeringETFSA/SI2015Tim11/blob/master/Task%203/Softversko%20rje%C5%A1enje%20za%20menad%C5%BEment%20dokumenata-2.pdf)
