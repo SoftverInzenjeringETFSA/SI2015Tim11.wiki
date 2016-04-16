@@ -7,7 +7,7 @@ Welcome to the SI2015Tim11 wiki!
 [Task3 - SRS] (https://github.com/SoftverInzenjeringETFSA/SI2015Tim11/blob/master/Task%203/Softversko%20rje%C5%A1enje%20za%20menad%C5%BEment%20dokumenata-2.pdf)
 
 [Task 4 - UIS]
-(https://github.com/SoftverInzenjeringETFSA/SI2015Tim11/blob/master/Task%204/UIS.pdf)
+(https://github.com/SoftverInzenjeringETFSA/SI2015Tim11/blob/master/Task%204/Dizajn%20UI.pdf)
 
 [Task 4 - Dizajn sistema]
 (https://github.com/SoftverInzenjeringETFSA/SI2015Tim11/blob/master/Task%204/Dizajn-sistema-SMD-final.pdf)
