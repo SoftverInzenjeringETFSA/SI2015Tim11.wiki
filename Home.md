@@ -8,3 +8,6 @@ Welcome to the SI2015Tim11 wiki!
 
 [Task 4 - UIS]
 (https://github.com/SoftverInzenjeringETFSA/SI2015Tim11/blob/master/Task%204/UIS.pdf)
+
+[Task 4 - Dizajn sistema]
+(https://github.com/SoftverInzenjeringETFSA/SI2015Tim11/blob/master/Task%204/Dizajn-sistema-SMD-final.pdf)
