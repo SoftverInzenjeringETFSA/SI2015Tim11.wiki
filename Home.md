@@ -11,3 +11,6 @@ Welcome to the SI2015Tim11 wiki!
 
 [Task 4 - Dizajn sistema]
 (https://github.com/SoftverInzenjeringETFSA/SI2015Tim11/blob/master/Task%204/Dizajn-sistema-SMD-final.pdf)
+
+[Task 4 - ERD]
+(https://github.com/SoftverInzenjeringETFSA/SI2015Tim11/blob/master/Task%204/Softversko%20rje%C5%A1enje%20za%20menad%C5%BEment%20dokumenata%20-%20ERD.pdf)
