@@ -17,3 +17,6 @@ Welcome to the SI2015Tim11 wiki!
 
 [Uputstvo za uspostavu radnog okruzenja]
 (https://github.com/SoftverInzenjeringETFSA/SI2015Tim11/blob/master/Upustvo-za-uspostavu-radnog-okru%C5%BEenja_V1.docx)
+
+[Uputstvo za instalaciju programa i instalacija]
+(https://github.com/SoftverInzenjeringETFSA/SI2015Tim11/tree/master/Instalacija)
